@@ -22,7 +22,6 @@ The main functions take these five parameters in this order: `m2_11, m2_22, m2_1
 | `TorsionShapes.py` | Exact tree-level bispectra: full shapes of all twelve cubic interactions, squeezed limit as a sum of quasi-normal modes, weak-mixing closed forms | Sec. V |
 | `Theory.py`, `Solver.py`, `Parameters.py` | [CosmoFlow](https://github.com/deniswerth/CosmoFlow) adapted to this theory, used as an independent numerical check | Figs. 1, 2, 4 |
 | `Numerics three-field.ipynb` | Computes the data and draws every figure of the paper | all figures |
-| `TorsionShapes_tutorial.ipynb` | Step-by-step introduction to `TorsionShapes.py` | — |
 | `*.npz`, `*.csv` | Data behind the figures | |
 | `*.pdf` | The figures | |
 
